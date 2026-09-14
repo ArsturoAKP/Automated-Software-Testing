@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+Thumbs.db
+
+# Private quiz repo — keep out of this public repo
+weekly-class-practical/week2/st211-quizzes-6705142012/
