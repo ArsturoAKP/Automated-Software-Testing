@@ -1,5 +1,5 @@
 import pytest
 
-@pytest.marker.nonexistent_marker
+@pytest.mark.nonexistent_marker
 def test_bad_marker():
     assert True
